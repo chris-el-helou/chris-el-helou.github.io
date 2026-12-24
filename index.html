@@ -33,7 +33,7 @@ p{color:var(--grey)}
 .mail{background:var(--blue);color:white;padding:11px 17px;border-radius:7px}
 .mail:hover{background:#1435ac;color:white;text-decoration:none}
 
-.scene{width:100%;display:block}
+.scene{width:100%;display:block;aspect-ratio:1;border-radius:22px;box-shadow:0 12px 32px #102e6017}.hero>div{padding-right:7%}@media(max-width:760px){.hero>div{padding-right:0}}
 .hero p{margin:17px 0;max-width:530px;font-size:17px}
 .links{margin-top:25px}
 .hero{padding:60px 0 74px}
@@ -90,43 +90,7 @@ footer a:first-child{color:var(--blue)}
 <a href="https://github.com/chris-el-helou"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6A4.7 4.7 0 0 1 5.7 9c-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.4 1.3a12 12 0 0 1 6 0c2.3-1.6 3.3-1.3 3.3-1.3.7 1.7.3 3 .1 3.3a4.7 4.7 0 0 1 1.3 3.2c0 4.6-2.8 5.6-5.5 5.9.5.4.8 1.1.8 2.2v3c0 .3.2.7.8.6A12 12 0 0 0 12 .5"/></svg>GitHub</a>
 <a href="https://www.linkedin.com/in/chris-el-helou"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3"/><path fill="white" d="M4 9h3v11H4zm5 0h3v1.5c2-3 8-2.6 8 3V20h-3v-6c0-3-4-3-4 0v6H9z"/><circle fill="white" cx="5.5" cy="5.5" r="1.8"/></svg>LinkedIn</a>
 </div></div>
-<svg class="scene" viewBox="0 0 510 480" role="img" aria-labelledby="illustration" xmlns="http://www.w3.org/2000/svg">
-<title id="illustration">Concept illustration of onboard perception. A car detects two vehicles and follows a lane using an onboard processor.</title>
-<defs>
-<linearGradient id="road" x2="0" y2="1"><stop stop-color="#e4edfc"/><stop offset="1" stop-color="#f8faff"/></linearGradient>
-<linearGradient id="scan" x2="0" y2="1"><stop stop-color="#16cdaa" stop-opacity=".04"/><stop offset="1" stop-color="#16cdaa" stop-opacity=".46"/></linearGradient>
-<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#ebf2ff"/><stop offset="1" stop-color="#9db4dd"/></linearGradient>
-<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c7d6ef"/></pattern>
-<g id="car" stroke="#1b396e" stroke-width="1.7" stroke-linejoin="round">
-<ellipse cy="34" rx="72" ry="7" fill="#253558" opacity=".14" stroke="none"/>
-<path fill="#14284c" d="M-59 8h19v26h-19zM40 8h19v26H40zM-47 -10l-23 -4v8l18 3H52l18-3v-8l-23 4"/>
-<path fill="url(#metal)" d="M-60 21Q-65 -3 -53 -10L-40 -35Q-37 -42 0 -42T40 -35L53 -10Q65 -3 60 21L50 29H-50Z"/>
-<path fill="#193866" d="M-45 -12L-34 -33Q0 -38 34 -33L45 -12Z"/>
-<path fill="#345988" stroke="none" d="M-40 -15L-31 -31L22 -33Z"/>
-<path fill="#1e3c66" d="M-56 20H56L48 28H-48Z"/>
-<path fill="#ff685b" d="M-59 -4L-24 -1L-30 6L-59 3ZM59 -4L24 -1L30 6L59 3Z"/>
-<rect x="-14" y="6" width="28" height="9" rx="2" fill="#fff" stroke="#8098c1"/>
-</g>
-</defs>
-<rect x="14" y="25" width="484" height="430" fill="url(#dots)"/>
-<g fill="#e2ecfe"><path d="M22 135V96H44V70H72V133H81V89H104V117H115V52H142V131H157V87H181V115H197V98H214V135ZM302 135V89H322V113H344V72H382V103H406V55H430V134H447V96H480V135Z"/></g>
-<path d="M16 135H494" stroke="#aec4e4"/>
-<path fill="url(#road)" d="M14 320L218 135H292L496 320V436H14Z"/>
-<g stroke="#91abd5" fill="none" stroke-width="1.7"><path d="M14 320L218 135M292 135L496 320"/><path stroke-width="3" stroke-dasharray="20 14" d="M142 426L244 135M368 426L266 135"/></g>
-<path d="M255 358L80 195Q255 84 430 195Z" fill="url(#scan)" stroke="#17ab9d" stroke-dasharray="5 6"/>
-<path d="M172 281Q255 220 338 281M135 247Q255 158 375 247M206 313Q255 279 304 313" fill="none" stroke="#20b6a3" stroke-width="1.7"/>
-<path d="M195 351L248 138H262L315 351" fill="#2254ed" fill-opacity=".09" stroke="#2455ed" stroke-width="2"/>
-<path d="M245 261L255 249L265 261M247 233L255 224L263 233M249 209L255 202L261 209" fill="none" stroke="#234de6" stroke-width="3"/>
-<use href="#car" transform="translate(145 226) scale(.61)"/>
-<use href="#car" transform="translate(317 175) scale(.36)"/>
-<g fill="none" stroke="#2452ee" stroke-width="2"><rect x="96" y="192" width="98" height="64" rx="3"/><rect x="285" y="151" width="64" height="46" rx="3"/></g>
-<path fill="#2452ee" d="M95 192v-21h72v21ZM284 151v-21h72v21Z"/>
-<g font-family="monospace" font-size="13" fill="white" text-anchor="middle"><text x="131" y="186">CAR 01</text><text x="320" y="145">CAR 02</text></g>
-<use href="#car" transform="translate(255 357) scale(1.28)"/>
-<g stroke="#2452ee" stroke-width="2" fill="none"><path d="M255 319H364L406 277H442"/><circle cx="255" cy="319" r="6" fill="white"/><circle cx="255" cy="319" r="2" fill="#2452ee"/></g>
-<g transform="translate(434 276)" stroke="#2452ee"><rect x="-27" y="-27" width="54" height="54" rx="8" fill="#fafbff" stroke-width="2"/><path d="M-15 -34v7m10 0v-7m10 0v7m10 0v-7M-15 34v-7m10 0v7m10 0v-7m10 0v7M-34 -15h7m0 10h-7m0 10h7m0 10h-7M34 -15h-7m0 10h7m0 10h-7m0 10h7" stroke-width="3"/><rect x="-19" y="-19" width="38" height="38" rx="3" fill="#2452ee"/><text y="6" fill="#fff" stroke="none" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="18">AI</text></g>
-<text x="255" y="446" fill="#375886" font-family="monospace" text-anchor="middle" font-size="13" letter-spacing="2">ON-DEVICE PERCEPTION</text>
-</svg>
+<img class="scene" src="physical-ai.webp" alt="Concept illustration of a stereo vision robot arm inspecting a machined part above an embedded computer, with a drone in the background." fetchpriority="high">
 
 </section>
 <section id="projects">
