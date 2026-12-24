@@ -51,6 +51,10 @@ p{color:var(--grey)}
 
 h2{font-size:36px;letter-spacing:-.055em;line-height:1.25}
 .head{margin-bottom:26px}
+#projects .head{flex-wrap:wrap;gap:8px}
+#projects .meta{flex-wrap:wrap;gap:8px}
+#projects article:first-child{grid-column:1/-1}
+.project-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:auto}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 article{border:1px solid var(--line);border-radius:16px;background:white;padding:29px;display:flex;flex-direction:column;align-items:start}
 .meta{width:100%;margin-bottom:18px}
@@ -94,20 +98,28 @@ footer a:first-child{color:var(--blue)}
 
 </section>
 <section id="projects">
-<div class="head"><h2>Selected projects</h2><span class="num">2025 — 2026</span></div>
+<div class="head"><h2>Academic projects</h2><span class="num">2025 — 2026</span></div>
 <div class="grid">
+<article>
+<div class="meta">MVA Robotics / LIBERO <time>2026 · In progress</time></div>
+<h3>Mini-π₀.₅</h3>
+<p>Can a robot turn a language instruction into a sequence of actions? For our MVA robotics project, we’re reimplementing parts of π₀.₅ with SmolVLA and testing how subtask planning affects simulated pick-and-place tasks.</p>
+<details><summary>Planning &amp; control</summary><p>We compare a separate planner and controller with a shared model that learns to predict subtasks and generate robot actions through flow matching.</p></details>
+<a href="https://github.com/chris-el-helou/mini-pi05" aria-label="View Mini-π₀.₅ on GitHub">View on GitHub ↗</a>
+</article>
 <article>
 <div class="meta">TinyML / ESP32-S3 <time>2026</time></div>
 <h3>WaveControl</h3>
-<p>Our team built a gesture recognizer that works across different arm positions. A 28,000-parameter model achieved over 95% classification accuracy on an ESP32-S3.</p>
-<details><summary>Model &amp; deployment</summary><p>We compared a 1D convolutional network with an LSTM using multiple channels of inertial sensor data. The deployed convolutional model needs about 110 KB for its 32-bit weights.</p></details>
-<a href="https://www.youtube.com/watch?v=3r6zfva1hC0">Watch demo ↗</a>
+<p>Our team built a gesture recognizer that works across different arm positions. I worked on the AI pipeline that classifies six gestures from accelerometer and gyroscope data.</p>
+<details><summary>Model &amp; deployment</summary><p>We compared a 1D convolutional network with an LSTM using multiple channels of inertial sensor data. Quantizing the rebuilt CNN reduced its file size from 66 KB to 23 KB, with one fewer correct prediction across 192 recordings.</p></details>
+<div class="project-links"><a href="https://github.com/chris-el-helou/wavecontrol-ai" aria-label="View WaveControl on GitHub">View on GitHub ↗</a><a href="https://www.youtube.com/watch?v=3r6zfva1hC0">Watch demo ↗</a></div>
 </article>
 <article>
 <div class="meta">Computer vision / Jetson Nano <time>2025</time></div>
-<h3>Real-time gesture detection</h3>
-<p>Can a camera recognize a gesture fast enough for an immediate response? I optimized video processing and YOLOv8 inference on a Jetson Nano to bring latency below 50 ms.</p>
+<h3>Air Paint</h3>
+<p>Air Paint lets you draw in the air with hand gestures. I optimized video processing and YOLOv8 segmentation on a Jetson Nano.</p>
 <details><summary>Vision pipeline</summary><p>Here the input is a stream of video frames. The Jetson Nano processes each frame and runs the detector locally, so the time spent preparing the image matters alongside inference time.</p></details>
+<a href="https://github.com/chris-el-helou/air-paint" aria-label="View Air Paint on GitHub">View on GitHub ↗</a>
 </article>
 </div>
 </section>
