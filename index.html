@@ -32,7 +32,23 @@ p{color:var(--grey)}
 .links svg{width:19px;fill:currentColor}
 .mail{background:var(--blue);color:white;padding:11px 17px;border-radius:7px}
 .mail:hover{background:#1435ac;color:white;text-decoration:none}
-canvas{width:100%;aspect-ratio:1.25;display:block;background:radial-gradient(#d5dff2 1px,transparent 1.2px) center/18px 18px}
+
+.scene{width:100%;display:block}
+.hero p{margin:17px 0;max-width:530px;font-size:17px}
+.links{margin-top:25px}
+.hero{padding:60px 0 74px}
+.stack{display:grid;grid-template-columns:1fr 1fr;gap:26px 48px;border-top:1px solid var(--line);padding:26px 0 65px}
+.stack h3,.work h3{font-size:20px;margin-bottom:6px;letter-spacing:-.025em}
+.stack p,.work p,.work details{font-size:16px}
+.work{margin-top:70px}
+.work .head{margin-bottom:14px;flex-wrap:wrap;gap:8px}
+.work .grid{margin:25px 0;gap:24px 40px}
+.work .grid div{border-top:1px solid var(--line);padding-top:18px}
+.work details{padding:18px 21px;background:#eef3fc;border-radius:10px}
+.work details p{max-width:86ch}
+#background{padding:58px 0 48px}
+@media(max-width:760px){.stack{grid-template-columns:1fr}.scene{max-width:440px;margin:auto}.work{margin-top:48px}.work .head{display:block}.work .num{display:block;margin-top:8px}.hero p{font-size:16px}}
+
 h2{font-size:36px;letter-spacing:-.055em;line-height:1.25}
 .head{margin-bottom:26px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -52,13 +68,13 @@ details p{margin:10px 0 0}
 footer{padding:35px 0 55px;border-top:1px solid var(--line);flex-wrap:wrap}
 footer a:first-child{color:var(--blue)}
 @media(max-width:900px){.hero{grid-template-columns:60% 40%}.links{gap:15px}.hero p{font-size:16px}}
-@media(max-width:760px){header{height:68px}nav{gap:16px;font-size:14px}.logo{font-size:0;gap:0}.hero,.grid,.row{grid-template-columns:1fr}.hero{padding:50px 0 38px;gap:30px}h1{font-size:11.9vw}.role{font-size:5.25vw}canvas{width:min(96%,390px);margin:auto;aspect-ratio:1.5}.links{font-size:14px;flex-wrap:wrap}.mail{padding:10px 13px}article{padding:22px}h2{font-size:30px}.row{gap:10px}#background{padding:52px 0}footer{gap:14px}.meta{font-size:11px}}
+@media(max-width:760px){header{height:68px}nav{gap:16px;font-size:14px}.logo{font-size:0;gap:0}.hero,.grid,.row{grid-template-columns:1fr}.hero{padding:50px 0 38px;gap:30px}h1{font-size:11.9vw}.role{font-size:5.25vw}.links{font-size:14px;flex-wrap:wrap}.mail{padding:10px 13px}article{padding:22px}h2{font-size:30px}.row{gap:10px}#background{padding:52px 0}footer{gap:14px}.meta{font-size:11px}}
 </style>
 </head>
 <body id="top">
 <header>
 <a class="logo" href="#top" aria-label="Chris El Helou home"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="M1 18h7L14 5l8 24 6-17 4 6h7" fill="none" stroke="#234de6" stroke-width="3.6" stroke-linejoin="round"/></svg>Chris El Helou</a>
-<nav><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 </header>
 <main>
 <section class="hero">
@@ -66,13 +82,52 @@ footer a:first-child{color:var(--blue)}
 <small>MVA · ENS Paris-Saclay</small>
 <h1>Chris El Helou<span>.</span></h1>
 <div class="role">AI &amp; Embedded Systems Engineer</div>
-<p>I build models that recognize movement from sensor signals and video. As a master’s student in Mathematics, Vision and Learning at ENS Paris-Saclay, I’m interested in how small and fast these models can get while staying accurate.</p>
+<p>I build models that recognize movement from sensor signals and video. My focus is on what happens when those models run on a small device, where every millisecond and kilobyte counts.</p>
+<p>At ENS Paris-Saclay, I’m pursuing the MVA master’s degree in Mathematics, Vision and Learning, with a focus on computer vision, statistical learning and deep learning architectures.</p>
+<p>Before the MVA, I spent three years at ETAS (Bosch Group). As an engineering apprentice, I contributed to more than ten projects spanning embedded software, vehicle data acquisition and AI.</p>
 <div class="links">
 <a class="mail" href="mailto:chris.el_helou@ens-paris-saclay.fr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zM2 6l10 8L22 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Email</a>
 <a href="https://github.com/chris-el-helou"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6A4.7 4.7 0 0 1 5.7 9c-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.4 1.3a12 12 0 0 1 6 0c2.3-1.6 3.3-1.3 3.3-1.3.7 1.7.3 3 .1 3.3a4.7 4.7 0 0 1 1.3 3.2c0 4.6-2.8 5.6-5.5 5.9.5.4.8 1.1.8 2.2v3c0 .3.2.7.8.6A12 12 0 0 0 12 .5"/></svg>GitHub</a>
 <a href="https://www.linkedin.com/in/chris-el-helou"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3"/><path fill="white" d="M4 9h3v11H4zm5 0h3v1.5c2-3 8-2.6 8 3V20h-3v-6c0-3-4-3-4 0v6H9z"/><circle fill="white" cx="5.5" cy="5.5" r="1.8"/></svg>LinkedIn</a>
 </div></div>
-<canvas aria-hidden="true" width="1500" height="1200"></canvas>
+<svg class="scene" viewBox="0 0 510 480" role="img" aria-labelledby="illustration" xmlns="http://www.w3.org/2000/svg">
+<title id="illustration">Concept illustration of onboard perception. A car detects two vehicles and follows a lane using an onboard processor.</title>
+<defs>
+<linearGradient id="road" x2="0" y2="1"><stop stop-color="#e4edfc"/><stop offset="1" stop-color="#f8faff"/></linearGradient>
+<linearGradient id="scan" x2="0" y2="1"><stop stop-color="#16cdaa" stop-opacity=".04"/><stop offset="1" stop-color="#16cdaa" stop-opacity=".46"/></linearGradient>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#ebf2ff"/><stop offset="1" stop-color="#9db4dd"/></linearGradient>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c7d6ef"/></pattern>
+<g id="car" stroke="#1b396e" stroke-width="1.7" stroke-linejoin="round">
+<ellipse cy="34" rx="72" ry="7" fill="#253558" opacity=".14" stroke="none"/>
+<path fill="#14284c" d="M-59 8h19v26h-19zM40 8h19v26H40zM-47 -10l-23 -4v8l18 3H52l18-3v-8l-23 4"/>
+<path fill="url(#metal)" d="M-60 21Q-65 -3 -53 -10L-40 -35Q-37 -42 0 -42T40 -35L53 -10Q65 -3 60 21L50 29H-50Z"/>
+<path fill="#193866" d="M-45 -12L-34 -33Q0 -38 34 -33L45 -12Z"/>
+<path fill="#345988" stroke="none" d="M-40 -15L-31 -31L22 -33Z"/>
+<path fill="#1e3c66" d="M-56 20H56L48 28H-48Z"/>
+<path fill="#ff685b" d="M-59 -4L-24 -1L-30 6L-59 3ZM59 -4L24 -1L30 6L59 3Z"/>
+<rect x="-14" y="6" width="28" height="9" rx="2" fill="#fff" stroke="#8098c1"/>
+</g>
+</defs>
+<rect x="14" y="25" width="484" height="430" fill="url(#dots)"/>
+<g fill="#e2ecfe"><path d="M22 135V96H44V70H72V133H81V89H104V117H115V52H142V131H157V87H181V115H197V98H214V135ZM302 135V89H322V113H344V72H382V103H406V55H430V134H447V96H480V135Z"/></g>
+<path d="M16 135H494" stroke="#aec4e4"/>
+<path fill="url(#road)" d="M14 320L218 135H292L496 320V436H14Z"/>
+<g stroke="#91abd5" fill="none" stroke-width="1.7"><path d="M14 320L218 135M292 135L496 320"/><path stroke-width="3" stroke-dasharray="20 14" d="M142 426L244 135M368 426L266 135"/></g>
+<path d="M255 358L80 195Q255 84 430 195Z" fill="url(#scan)" stroke="#17ab9d" stroke-dasharray="5 6"/>
+<path d="M172 281Q255 220 338 281M135 247Q255 158 375 247M206 313Q255 279 304 313" fill="none" stroke="#20b6a3" stroke-width="1.7"/>
+<path d="M195 351L248 138H262L315 351" fill="#2254ed" fill-opacity=".09" stroke="#2455ed" stroke-width="2"/>
+<path d="M245 261L255 249L265 261M247 233L255 224L263 233M249 209L255 202L261 209" fill="none" stroke="#234de6" stroke-width="3"/>
+<use href="#car" transform="translate(145 226) scale(.61)"/>
+<use href="#car" transform="translate(317 175) scale(.36)"/>
+<g fill="none" stroke="#2452ee" stroke-width="2"><rect x="96" y="192" width="98" height="64" rx="3"/><rect x="285" y="151" width="64" height="46" rx="3"/></g>
+<path fill="#2452ee" d="M95 192v-21h72v21ZM284 151v-21h72v21Z"/>
+<g font-family="monospace" font-size="13" fill="white" text-anchor="middle"><text x="131" y="186">CAR 01</text><text x="320" y="145">CAR 02</text></g>
+<use href="#car" transform="translate(255 357) scale(1.28)"/>
+<g stroke="#2452ee" stroke-width="2" fill="none"><path d="M255 319H364L406 277H442"/><circle cx="255" cy="319" r="6" fill="white"/><circle cx="255" cy="319" r="2" fill="#2452ee"/></g>
+<g transform="translate(434 276)" stroke="#2452ee"><rect x="-27" y="-27" width="54" height="54" rx="8" fill="#fafbff" stroke-width="2"/><path d="M-15 -34v7m10 0v-7m10 0v7m10 0v-7M-15 34v-7m10 0v7m10 0v-7m10 0v7M-34 -15h7m0 10h-7m0 10h7m0 10h-7M34 -15h-7m0 10h7m0 10h-7m0 10h7" stroke-width="3"/><rect x="-19" y="-19" width="38" height="38" rx="3" fill="#2452ee"/><text y="6" fill="#fff" stroke="none" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="18">AI</text></g>
+<text x="255" y="446" fill="#375886" font-family="monospace" text-anchor="middle" font-size="13" letter-spacing="2">ON-DEVICE PERCEPTION</text>
+</svg>
+
 </section>
 <section id="projects">
 <div class="head"><h2>Selected projects</h2><span class="num">2025 — 2026</span></div>
@@ -92,30 +147,34 @@ footer a:first-child{color:var(--blue)}
 </article>
 </div>
 </section>
+<section class="work" id="experience">
+<div class="head"><h2>ETAS · Bosch Group</h2><span class="num">Paris · 2023 — 2026</span></div>
+<p>As a multi-platform design and integration engineering apprentice, I worked on software that engineers use to collect vehicle data, test ECU functions and deploy models on embedded hardware.</p>
+<div class="grid">
+<div><h3>XCP &amp; CAN data logger</h3><p>I led development of a Raspberry Pi logger for XCP over Ethernet and CAN data acquisition. I benchmarked alternatives, wrote the specifications, set up cross-compilation with CMake and Conan, and took the software through integration, verification and validation.</p></div>
+<div><h3>INCA test automation</h3><p>I redesigned the C#/.NET tools used to automate vehicle data acquisition and testing. The changes improved test campaign efficiency by 30%, and the software became an official INCA add-on.</p></div>
+<div><h3>Real-time inference at Bosch AI Day</h3><p>I built and deployed an embedded AI prototype using TensorFlow, ASCMO and ETAS AI Coder. At Bosch AI Day, I demonstrated the model running in real time on the target hardware.</p></div>
+<div><h3>Customer newsletters with local LLMs</h3><p>I used LangChain and Ollama to build a tool that combines several language models to draft customer-facing “What’s New” newsletters. It reduced content creation time by 80%.</p></div>
+</div>
+<details><summary>Testing, customer presentations and product benchmarking</summary>
+<p>I tested ECU functions and real-time applications on test benches and in vehicles, working with ETAS ESxxx modules, ECU interfaces, CAN FD, Ethernet and XCP. My tools included INCA, MDA, INTECRIO and EHOOKS. I documented deployment and operation so that engineers could trace changes and maintain the software.</p>
+<p>At a dedicated Tech Day for Renault engineers, I demonstrated how to explore interactive ECU documentation in ETAS EHANDBOOK. I also presented projects to engineering managers, sales teams and colleagues across disciplines.</p>
+<p>In technical workshops, I used the House of Quality method to compare competing solutions against customer needs and inform product positioning.</p></details>
+</section>
 <section id="background">
-<div class="head"><h2>Background</h2></div>
+<div class="head"><h2>Education</h2></div>
 <div class="row"><time>2026 — 2027</time><div><h3>ENS Paris-Saclay</h3><p>Master MVA · Mathematics, Vision and Learning</p></div></div>
-<div class="row"><time>2023 — 2026</time><div><h3>ETAS · Bosch Group</h3><p>As an apprentice engineer, I demonstrated real-time embedded AI at Bosch AI Day and built a Raspberry Pi data logger for automotive networks. My vehicle data acquisition tools shortened test campaigns by 30% and became an official INCA add-on.</p></div></div>
 <div class="row"><time>2023 — 2026</time><div><h3>ESIEE Paris</h3><p>Engineering degree in Embedded Systems · Ranked 1st of 55</p></div></div>
 <div class="row"><time>2021 — 2023</time><div><h3>University of Montpellier</h3><p>BSc in Electronics, Electrical Energy and Automation · Ranked 1st of 77</p></div></div>
 </section>
+<section id="skills">
+<div class="head"><h2>Technical skills</h2></div>
+<div class="stack">
+<div><h3>AI &amp; machine learning</h3><p>Computer vision, deep learning, model optimization, PyTorch, TensorFlow, TensorFlow Lite, YOLO</p></div>
+<div><h3>Edge AI &amp; embedded systems</h3><p>TensorRT, TensorFlow Lite Micro, Jetson Nano, Raspberry Pi, STM32, ESP32, FreeRTOS</p></div>
+<div><h3>Software engineering</h3><p>C/C++, Python, C#/.NET, CMake, Conan, MATLAB/Simulink</p></div>
+<div><h3>Automotive systems</h3><p>CAN, CAN FD, XCP, LIN, AUTOSAR, ETAS INCA and ASCMO</p></div>
+</div></section>
 </main>
 <footer id="contact"><a href="mailto:chris.el_helou@ens-paris-saclay.fr">chris.el_helou@ens-paris-saclay.fr</a><a href="#top">Back to top ↑</a></footer>
-<script>
-const ctx=document.querySelector('canvas').getContext('2d');
-ctx.scale(3,3);
-const {sin,cos,exp}=Math;
-for(let i=0;i<94;i++){
- const v=i/93;
- ctx.beginPath();
- for(let j=0;j<=500;j++){
-  const u=j/500, x=8+377*u+108*v;
-  const z=exp(-16*(u-.5)**2);
-  const y=178+128*v-82*u+z*(114*sin(10*u+4*v-1.4)+42*cos(7*v+3*u));
-  ctx.lineTo(x,y);
- }
- ctx.strokeStyle='hsl('+(219+20*v)+' 86% '+(68-22*v)+'%)';
- ctx.lineWidth=.95;ctx.stroke();
-}
-</script>
 </body></html>
